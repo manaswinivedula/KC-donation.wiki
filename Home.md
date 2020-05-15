@@ -35,7 +35,9 @@ Demo Screens:
 1.Main Page
 
 These are the screenshots of the Main Page of the ‘KC Donation’ web application. Here we have given the following functionalities.
-https://github.com/manaswinivedula/KC-donation/blob/master/Documentation/KCScreenshots/c1.PNG
+
+![](https://github.com/manaswinivedula/KC-donation/blob/master/Documentation/KCScreenshots/c1.PNG)
+
 
  The Gallery of Donations can be seen in the Gallery Section.
 
