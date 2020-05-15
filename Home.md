@@ -19,7 +19,11 @@ Needs are the primary essentials. Many people suffer from them because of a shor
 Significance:
 
 The significance of this application is that it can fill the gap between the people having excessive items and people in need who are looking for those items. The people having excessive items like furniture, food, clothes, vehicles, etc. can upload their excessive items into the Donor page after uploading the Users can find the items available for donating and can access that through the user's page as per their need.  
+
 Objectives:
+The main objective of this project is to design a system where donors (those who have excess items) can donate their items only by posting its description on the system and then the requester will request that as per their need and collect from a given address.
+
+
 
    
 System Features:
