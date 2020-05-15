@@ -1,11 +1,16 @@
 
 CSEE 5590-0002 : Web/Mobile Programming
+
 Project Report
 ****KC Donation Web Application****
 Team 3
+
 Roshna Toke, ClassID: 23 
+
 Manaswini Vedula, ClassID: 24 
+
 Yamini Saraswathi Bommineni, ClassID: 03  
+
 Motivation:
 
 Needs are the primary essentials. Many people suffer from them because of a shortage of items and at the same time lots of excessive items have been Trashed. So, the main motivation of this application is to create a bridge between the Donor and users and making excessive items to reach for the people who are in need.
